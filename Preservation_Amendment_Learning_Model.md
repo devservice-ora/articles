@@ -72,8 +72,8 @@ Progress is evaluated qualitatively across five behavioral indicators rather tha
 
 ## 6. Ultimate Purpose: Fulfillment at the End of the Journey
 
-Disciplines, heuristics, and stages of growth are essential vehicles, yet they are not the final destination. Every cycle of reflection, endurance, and character refinement points toward a singular ultimate ideal: **God**—the transcendent source of truth, goodness, and wholeness.
+Habits and self-discipline are only tools along the way; the ultimate goal of the journey is **God**.
 
-* **The Ultimate Ideal:** Human effort can cultivate wisdom and resilience, but lasting fulfillment is found only when a life is oriented toward God rather than pure self-reliance or external achievement.
-* **Completeness in Union:** To have God is to have everything of enduring value. When a person is aligned with the ultimate source of being, restlessness, scarcity, and fragmented pursuits give way to true completeness.
-* **The Source of True Peace:** Beneath every outward ambition, the universal human search is a longing for deep, unshakeable peace. While self-mastery and favorable circumstances offer temporary calm, only God can grant the true, lasting peace that sustains the soul through every season and beyond all human limits.
+* **The Ultimate Ideal:** True fulfillment comes from orienting one's life toward God rather than relying solely on personal effort or worldly achievement.
+* **Having Everything:** To have God is to have everything that truly matters, bringing completeness where human striving falls short.
+* **True Peace:** Beneath every goal, everyone is searching for lasting peace—and only God can grant the deep, unshakeable peace that endures through every season of life.
