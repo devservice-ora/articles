@@ -33,8 +33,9 @@ Essays and frameworks exploring foundational pedagogical ideologies, student aff
 * [Statement of Diversity](https://github.com/devservice-ora/articles/blob/main/Statement%20of%20Diversity.pdf)
 * [Statement on Teaching Philosophy](https://github.com/devservice-ora/articles/blob/main/Teaching%20Statement.pdf)
 
-### 2. Educational Technology & *MindTools*
+### 2. Educational Technology, Learning Models, and *MindTools*
 Research focusing on how digital applications, databases, spreadsheets, and cognitive mapping serve as tools to foster higher-order thinking skills.
+* **[Reflective Preservation & Amendment Learning Model](https://github.com/devservice-ora/articles/blob/main/Preservation_Amendment_Learning_Model.md):** *New* 2026.
 * **[Mindtools Adaptive Model: One Truth, Many Paths](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Adaptive_Model_Problem_Solving.md):** *New* 2026.
 * **[Mindtools Framework: Engineering & Cognitive Problem-Solving](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Framework.md):** *New* 2026.
 * **[Mindtools and Mapping Framework: Engineering & Cognitive Mapping Strategies](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_and_Mapping_Framework.md):** *New* 2026.
