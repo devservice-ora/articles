@@ -72,7 +72,7 @@ Progress is evaluated qualitatively across five behavioral indicators rather tha
 
 ## 6. Ultimate Purpose: Fulfillment at the End of the Journey
 
-Habits and self-discipline are only tools along the way; the ultimate goal of the journey is **God**.
+Disciplines, heuristics, and stages of growth are essential means, but they are not the destination. Each cycle of reflection, endurance, and character refinement points toward one ultimate ideal: **God**—the transcendent source of truth, goodness, and wholeness.
 
 * **The Ultimate Ideal:** True fulfillment comes from orienting one's life toward God rather than relying solely on personal effort or worldly achievement.
 * **Having Everything:** To have God is to have everything that truly matters, bringing completeness where human striving falls short.
