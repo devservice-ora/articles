@@ -82,7 +82,7 @@ Disciplines, heuristics, and stages of growth are essential means, but they are 
 
 ## 7. Guiding Metaphor: The Version Control of Character
 
-**Guided Reflection:** *Like a GitHub repository, what does the version control of character look like at the end of the journey?*
+**Guided Reflection:** *Like a GitHub repository, what does the version control of character look like when you strip away your title, your bank account, and everything you have achieved, what does the living record of your character look like at the end of the journey?*
 
 Throughout life, human character develops much like an actively maintained software repository. Rather than relying on fragile human memory, the learner builds an enduring record of growth:
 
