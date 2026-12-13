@@ -1,6 +1,6 @@
 # Reflective Preservation & Amendment Learning Model
 
-*Derived from the Personal Success Model & "Reflections on Religious Devotion" (Jim D. Pham, 2026)*
+*Derived from the Personal Success Model & "Reflections on Spiritual Quest" (Jim D. Pham, 2026)*
 
 This learning model translates the Personal Success Model into a lifelong, metacognitive system for human development. Its core premise is that experience does not automatically produce wisdom: because *"over time, everything will be forgotten,"* lasting learning requires deliberate documentation, heuristic anchoring, stress-testing through adversity, periodic auditing, and open transmission to others.
 
