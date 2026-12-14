@@ -36,6 +36,7 @@ Essays and frameworks exploring foundational pedagogical ideologies, student aff
 ### 2. Educational Technology, Learning Models, and *MindTools*
 Research focusing on how digital applications, databases, spreadsheets, and cognitive mapping serve as tools to foster higher-order thinking skills.
 * **[Reflective Preservation & Amendment Learning Model](https://github.com/devservice-ora/articles/blob/main/Preservation_Amendment_Learning_Model.md):** *New* 2026.
+* **[Comprehensive AI Tools & TOTS Evaluation Compendium](https://github.com/devservice-ora/AI/blob/main/Comprehensive_AI_AI_Tools_Evaluation_Compendium-2026.md):** *New* 2026.
 * **[Strategic Choice Learning Model](https://github.com/devservice-ora/articles/blob/main/strategic_choice_learning_model_sclm.md):** *New* 2026.
 * **[Mindtools Adaptive Model: One Truth, Many Paths](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Adaptive_Model_Problem_Solving.md):** *New* 2026.
 * **[Mindtools Framework: Engineering & Cognitive Problem-Solving](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Framework.md):** *New* 2026.
