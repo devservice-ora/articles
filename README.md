@@ -35,14 +35,15 @@ Essays and frameworks exploring foundational pedagogical ideologies, student aff
 
 ### 2. Educational Technology, Learning Models, and *MindTools*
 Research focusing on how digital applications, databases, spreadsheets, and cognitive mapping serve as tools to foster higher-order thinking skills.
-* **[Reflective Preservation & Amendment Learning Model](https://github.com/devservice-ora/articles/blob/main/Preservation_Amendment_Learning_Model.md):** *New* 2026.
-* **[The AI-Assisted Device Train of Thought Synthesis (AID-TOTS) Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Assisted_Device_Learning_Model-2026.md):** *New* 2026.
-* **[Comprehensive AI Tools & TOTS Evaluation Compendium](https://github.com/devservice-ora/AI/blob/main/Comprehensive_AI_AI_Tools_Evaluation_Compendium-2026.md):** *New* 2026.
-* **[Strategic Choice Learning Model](https://github.com/devservice-ora/articles/blob/main/strategic_choice_learning_model_sclm.md):** *New* 2026.
-* **[Mindtools Adaptive Model: One Truth, Many Paths](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Adaptive_Model_Problem_Solving.md):** *New* 2026.
-* **[Mindtools Framework: Engineering & Cognitive Problem-Solving](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Framework.md):** *New* 2026.
-* **[Mindtools and Mapping Framework: Engineering & Cognitive Mapping Strategies](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_and_Mapping_Framework.md):** *New* 2026.
-* **[Train of Thought Synthesis (TOTS) Learning Model](https://github.com/devservice-ora/AI/blob/main/Train_of_Thought%20Synthesis_Learning_Model.md):** A *new* learning model developed in 2026.
+* **[Reflective Preservation & Amendment Learning Model](https://github.com/devservice-ora/articles/blob/main/Preservation_Amendment_Learning_Model.md)** *New* 2026.
+* **[The AI-Anchored Knowledge Synthesis (AAKS) Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Anchored_Knowledge_Synthesis_Learning_Model-2026.md)** *New* 2026.
+* **[The AI-Assisted Device Train of Thought Synthesis (AID-TOTS) Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Assisted_Device_Learning_Model-2026.md)** *New* 2026.
+* **[Comprehensive AI Tools & TOTS Evaluation Compendium](https://github.com/devservice-ora/AI/blob/main/Comprehensive_AI_AI_Tools_Evaluation_Compendium-2026.md)** *New* 2026.
+* **[Strategic Choice Learning Model](https://github.com/devservice-ora/articles/blob/main/strategic_choice_learning_model_sclm.md)** *New* 2026.
+* **[Mindtools Adaptive Model: One Truth, Many Paths](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Adaptive_Model_Problem_Solving.md)** *New* 2026.
+* **[Mindtools Framework: Engineering & Cognitive Problem-Solving](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_Framework.md)** *New* 2026.
+* **[Mindtools and Mapping Framework: Engineering & Cognitive Mapping Strategies](https://github.com/devservice-ora/AI/blob/main/AI_Mindtools_and_Mapping_Framework.md)** *New* 2026.
+* **[Train of Thought Synthesis (TOTS) Learning Model](https://github.com/devservice-ora/AI/blob/main/Train_of_Thought%20Synthesis_Learning_Model.md)** *New* 2026.
 * [MindTools - Basic Concepts](https://github.com/devservice-ora/articles/blob/main/MindTools.pdf)
 * [MindTools - Concept Maps and Semantic Networks](https://github.com/devservice-ora/articles/blob/main/Concept%20Maps%20and%20Semantic%20Networks.pdf)
 * [MindTools - Database and Relationship](https://github.com/devservice-ora/articles/blob/main/MindTools%20-%20Database%20and%20Relationship.pdf)
