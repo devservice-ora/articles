@@ -35,6 +35,7 @@ Essays and frameworks exploring foundational pedagogical ideologies, student aff
 
 ### 2. Educational Technology, Learning Models, and *MindTools*
 Research focusing on how digital applications, databases, spreadsheets, and cognitive mapping serve as tools to foster higher-order thinking skills.
+* **[Evolving from Digital Communication to Human-First AI Fluency Learning Model](https://github.com/devservice-ora/AI/blob/main/Human_First_AI_Communication_Learning_Model-2026.md)** *New* 2026.
 * **[Reflective Preservation & Amendment Learning Model](https://github.com/devservice-ora/articles/blob/main/Preservation_Amendment_Learning_Model.md)** *New* 2026.
 * **[The AI-Anchored Knowledge Synthesis (AAKS) Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Anchored_Knowledge_Synthesis_Learning_Model-2026.md)** *New* 2026.
 * **[The AI-Assisted Device Train of Thought Synthesis (AID-TOTS) Learning Model](https://github.com/devservice-ora/AI/blob/main/AI_Assisted_Device_Learning_Model-2026.md)** *New* 2026.
