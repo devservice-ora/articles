@@ -2,11 +2,9 @@
 
 **Source Foundation:** Adapted from *Strategic Choice Theory* by Jim D. Pham
 
-**See also**: [SCLM Diagram](https://github.com/devservice-ora/articles/blob/main/Strategic_Choice_Learning_Model-2026.pdf) for more information.
-
-## Executive Overview
-
 The Strategic Choice Learning Model (SCLM) translates organizational decision-making theory into a constructivist learning framework. Grounded in Open Systems Theory and Anti-Positivistic perspectives, the model recognizes that meaningful learning—much like leadership in dynamic, bureaucratic environments—is rarely a purely linear or strictly mechanical exercise. Because real-world problem spaces involve uncertainty, competing constraints, and human fallibility, durable learning occurs at the intersection of **external environmental forces**, **internal idiosyncratic learner preferences**, and **calibrated structural coupling**.
+
+**See also**: [SCLM Diagram](https://github.com/devservice-ora/articles/blob/main/Strategic_Choice_Learning_Model-2026.pdf) for more information.
 
 ## 1. Dual Forces Governing the Learning Context
 
