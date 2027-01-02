@@ -18,26 +18,32 @@ At its core rests a unifying premise: **within real-world constraints, everythin
 ## 🎯 Learning Outcomes
 By engaging with the Strategic Choice Learning Model (SCLM), learners will be able to:
 * **Analyze** how external environmental forces and internal idiosyncratic preferences interact to shape complex learning and decision-making contexts.
-* **Evaluate** their own cognitive biases, prior assumptions, and power/legitimacy preferences before committing to a problem-solving approach.
+* **Evaluate** their own cognitive biases, prior assumptions, power/legitimacy preferences, moral compass, and learning model before committing to a problem-solving approach.
 * **Apply** calibrated structural coupling by choosing tightly coupled methods for foundational mechanics and loosely coupled methods for exploratory synthesis.
 * **Synthesize** systematic, empirical verification with reflective intuition to make and defend informed, self-authored decisions under uncertainty.
 * **Recognize** that every action—and every inaction—represents a deliberate choice carrying trade-offs, opportunity costs, and accountability.
-* **Quantify** competing priorities using learner-assigned weights and alignment rubrics to identify strategic trade-offs and sustainable balance.
+* **Quantify** competing priorities using learner-assigned weights, complexity indices, and alignment rubrics to identify strategic trade-offs and sustainable balance.
 
 ## ⚖️ 1. Dual Forces Governing the Strategic Choice Zone
 
 Every real-world problem or learning situation operates in a **complex, dynamic, and open system** shaped by two interacting sets of forces converging in the **Strategic Choice Zone**:
 
 ### 🌍 External Environmental Forces (Beyond Individual Control)
-* **Open Systems Dynamics:** External context, governance, culture, competition, and evolving technological ecosystems that shape the problem space.
-* **Cultural Theory:** Social and cultural needs, shared norms, and community values that frame how knowledge is interpreted and applied.
-* **Population Ecology Theory:** Stochastic selection and evolutionary pressures that favor adaptive, resilient capabilities as domain standards shift.
-* **Complexity Theory:** Non-linear network interactions, emergence, and dynamic system behaviors requiring adaptive sense-making rather than static rule-following.
+* **Environmental Uncertainty (Open Systems & Contingency Theory):** Volatility, shifting priorities, and imperfect information across broader organizational, technological, and competitive ecosystems.
+* **Rules, Standards & Constraints (Machine Theory & Structuralism):** Hard boundaries—deadlines, budgets, compliance rules, safety requirements, institutional policies, and finite capacity.
+* **Stakeholder & Network Pressure (Human Relations & Systems Thinking / Complexity):** Non-linear, interdependent relationships across teams, family, learners, and community with competing expectations and timelines.
+* **Cultural Norms & Expectations (Institutional Theory & Cultural Theory):** Unwritten social and organizational rules about responsiveness, overwork, shared values, and status that nudge choices toward reactivity or conformity.
+
+*(Note: Population Ecology Theory underpins how stochastic external pressures and evolving domain standards select for adaptive, resilient capabilities over time.)*
 
 ### 🪞 Internal Idiosyncratic Preferences (Learner & Leader Discretion — *The Discretionary Filter*)
-* **Critical Theory (Power & Control Preferences):** How learners and leaders navigate autonomy, authority, and control over their cognitive process.
-* **Institutionalism (Legitimacy Preferences):** The drive for legitimacy, reputation, social approval, credibility, and alignment with recognized standards.
-* **Personal Discretion & Bounded Rationality:** Values, beliefs, experiences, ego, growth ambitions, leadership styles, non-rational instincts, cognitive biases, and bounded rationality (Simon, 1997) that act as a discretionary filter on incoming information.
+* **Power & Control Needs (Critical Theory & Political Frame):** How learners and leaders navigate autonomy, authority, and control over their cognitive process—including reluctance to delegate out of fear that quality or authority will suffer.
+* **Legitimacy & Identity Drivers (Institutionalism & Identity Theory):** The drive for credibility, reputation, social approval, and alignment with recognized standards or self-image (e.g., being seen as endlessly reliable).
+* **Mental Models & Heuristics (Bounded Rationality — Simon, 1997):** Pattern recognition, lived experience, rapid intuition, and mental shortcuts that act as a discretionary filter on incoming information—valuable when calibrated, risky when unexamined.
+* **Personal Thresholds & Priorities (Multi-Attribute Utility Theory — Keeney & Raiffa, 1993):** Non-negotiable health floors, balance targets, and learner-assigned domain weights that define what "good balance" looks like in a given season of life.
+* **Moral Values & Ethical Compass (Ethical Decision-Making & Virtue Ethics — Rest, 1986; Aristotle):** Integrity, fairness, duty of care, and right-versus-wrong boundaries that separate what is merely expedient or profitable from what is genuinely right and honorable.
+  * *Reflective Example:* Checking the internal movement of one's being—noticing an inner tug of discomfort or rationalization before taking a shortcut, then pausing to choose the path aligned with conscience and integrity.
+* **Learning Model & Cognitive Scaffolding (Constructivism & TOTS Learning Model):** How the learner structures thought, verifies fundamentals, and turns experience into growth—governing whether they react on autopilot or synthesize information deliberately through structured reflection and inquiry.
 
 ## 🔄 2. Core Architecture: The 4-Phase Learning & Decision-Making Cycle
 
@@ -45,10 +51,27 @@ The model guides learners through four sequential phases from scanning a complex
 
 | Phase | Theoretical Anchor | Learner Cognitive Action | Scaffolding & Instructional Design |
 | :--- | :--- | :--- | :--- |
-| **1. Environmental & Systemic Scan** | Open Systems, Cultural, Population Ecology & Complexity Theories | Map external forces, network dynamics, systemic constraints, and stakeholders before jumping to solutions. | Present authentic, ill-structured problems with visible variables (governance, culture, competing priorities) rather than isolated textbook drills. |
-| **2. Idiosyncratic Filter & Bias Audit** | Critical Theory (power/control) & Institutionalism (legitimacy) | Identify personal filters, biases, power/legitimacy needs, and cognitive assumptions that shape how new information is interpreted. | Prompt learners to explicitly state assumptions, preferred problem-solving styles, and potential blind spots before committing to an approach. |
-| **3. Calibrated Structural Coupling** | Situational & Contingency Adjustment (Weick, 1976: Tightly vs. Loosely Coupled) | Calibrate adjustment methods between **tightly coupled discipline** (structured rules, scientific management, standard procedures) and **loosely coupled adaptivity** (experimentation, flexibility, situational synthesis). | Sequence instruction from guided, tightly scaffolded fundamentals to open-ended, loosely coupled design challenges as competence grows. |
-| **4. Intuitive-Analytical Synthesis** | Marrying Scientific Management (Machine/Closed Systems) with Intuitive Discretion (*Blink / rapid heuristics*) | Integrate rational, empirical analysis with intuitive judgment into defensible, self-authored action. | Require learners to defend why a solution works through both empirical testing (nomothetic/procedural proof) and reflective justification. |
+| **1. Environmental & Systemic Scan** | Open Systems, Cultural, Population Ecology & Complexity Theories | Map external forces, stakeholders, constraints, cultural norms, and rate **Uncertainty**, **Rigidity**, and **Network Complexity** (0–100%). | Present authentic, ill-structured problems with visible variables (governance, culture, competing priorities) rather than isolated textbook drills. |
+| **2. Idiosyncratic Filter & Bias Audit** | Critical Theory (power/control), Institutionalism (legitimacy), Virtue Ethics & Constructivism | Surface personal filters—power/control, legitimacy, moral compass, learning model, prior assumptions—and audit against the **6 Core Cognitive Biases**. | Prompt learners to explicitly state assumptions, preferred problem-solving styles, and potential blind spots before committing to an approach. |
+| **3. Calibrated Structural Coupling** | Situational & Contingency Adjustment (Weick, 1976: Tightly vs. Loosely Coupled) | Calibrate **Coupling Posture** between **tightly coupled discipline** (< 35%) and **loosely coupled adaptivity** (> 65%), using **Balanced / Hybrid** (35–65%) when mixed. | Sequence instruction from guided, tightly scaffolded fundamentals to open-ended, loosely coupled design challenges as competence grows. |
+| **4. Intuitive-Analytical Synthesis** | Marrying Scientific Management (Machine/Closed Systems) with Intuitive Discretion (*Blink / rapid heuristics*) | Balance **Empirical Rigor** vs. **Reflective Intuition** into a defensible, self-authored **Final Decision Statement**. | Require learners to defend why a solution works through both empirical testing (nomothetic/procedural proof) and reflective justification. |
+
+### 🕵️ Phase 2 Reference: The 6-Item Bias Audit Checklist
+1. **Overconfidence Bias:** Overestimating capacity or underestimating time/energy needed.
+2. **Status-Quo Bias:** Sticking with existing routines simply because they are familiar.
+3. **Sunk-Cost Fallacy:** Continuing a path because of past investment rather than future value.
+4. **Confirmation Bias:** Filtering feedback to defend an existing belief or draft.
+5. **Availability Heuristic:** Overweighting the most vivid or recent event in memory.
+6. **Anchoring Bias:** Relying too heavily on the first number, deadline, or norm encountered.
+
+### 📐 Phase 1 & Phase 3 Quantitative Formulas (SCLM Studio Diagnostics)
+* **External Complexity Index (%):**
+  $$\text{Complexity Index} = \text{round}\left(\frac{\text{Uncertainty} + \text{Rigidity} + \text{Complexity}}{3}\right)$$
+* **Recommended Coupling Posture (%):**
+  $$\text{Recommended Coupling} = \text{round}\left(\frac{\text{Uncertainty} + \text{Complexity} + (100 - \text{Rigidity})}{3}\right)$$
+  * **$< 35\%$:** Tightly Coupled
+  * **$35\%–65\%$:** Balanced / Hybrid
+  * **$> 65\%$:** Loosely Coupled
 
 ## ⚙️ 3. Operational Principles for Implementation
 
@@ -62,80 +85,78 @@ The model guides learners through four sequential phases from scanning a complex
 
 ## 🛠️ 4. Practical Application Workflow (Learner Cycle)
 
-1. **Frame the Ecosystem (Phase 1):** Identify what external rules, tools, stakeholders, and environmental variables govern the problem.
-2. **Check Your Lens (Phase 2):** Ask, *"What assumptions, past habits, or shortcuts am I bringing to this problem that might skew my judgment?"*
-3. **Choose Your Coupling (Phase 3):** Determine whether the task requires strict step-by-step execution (tightly coupled) or adaptive experimentation (loosely coupled).
-4. **Validate & Impact (Phase 4):** Test the solution against objective criteria, refine based on feedback, and articulate how the outcome creates positive value.
+1. **Frame the Ecosystem (Phase 1):** Identify external rules, tools, stakeholders, and cultural norms governing the problem, and estimate Uncertainty, Rigidity, and Network Complexity.
+2. **Check Your Lens (Phase 2):** Audit power/control needs, legitimacy drivers, moral values, learning model, prior assumptions, and the 6 cognitive biases.
+3. **Choose Your Coupling (Phase 3):** Determine which anchor tasks require strict step-by-step execution (tightly coupled) versus adaptive experimentation (loosely coupled).
+4. **Validate & Impact (Phase 4):** Test the solution against objective criteria, cross-check with reflective intuition, and record a self-authored Final Decision Statement.
 
-## 🧩 5. Case Study: Navigating Work, Family, Life & Community Balance
+## 🧩 5. Case Study 1: Work, Family, Life & Community Balance
 
 ### 📌 Scenario Overview
-Consider a mid-to-late-career professional balancing four high-stakes domains simultaneously: a demanding full-time technical leadership role, part-time teaching or entrepreneurial ventures, family responsibilities (spouse, adult or growing children, aging parents), and personal health, rest, and community commitments (e.g., volunteering, hobbies, travel).
-
-During a peak quarterly cycle, all four domains collide at once: a critical workplace release deadline, mid-term grading and student support, an unexpected family event or household repair, and an invitation to lead a local community initiative. Trying to treat time management as a rigid, closed-system spreadsheet leads to burnout; relying purely on ad-hoc intuition leads to missed commitments.
+Consider a mid-to-late-career professional balancing four high-stakes domains simultaneously: a demanding full-time technical leadership role, part-time teaching or entrepreneurial ventures, family responsibilities, and personal health, rest, and community commitments. During a peak quarterly cycle, all four domains collide at once: a critical workplace release deadline, mid-term grading and student support, an unexpected family event or household repair, and an invitation to lead a local community initiative.
 
 ### 🔄 Applying the 4-Phase SCLM Cycle
 
 | Phase | Application to Work-Family-Life Balance |
 | :--- | :--- |
-| **1. Environmental & Systemic Scan** | Map the non-negotiable external pressures across all domains: **Open Systems** (work deadlines, academic calendar, family schedules), **Cultural Norms** (workplace expectations of availability, family traditions), **Population Ecology** (evolving industry/AI demands requiring continuous skill renewal), and **Complexity** (how stress in one domain—such as poor sleep or a sudden home repair—cascades nonlinearly into the others). |
-| **2. Idiosyncratic Filter & Bias Audit** | Surface the internal assumptions driving overcommitment: **Power & Control (Critical Theory)** (e.g., *"If I delegate or say no, things won't meet my standards"*), **Legitimacy (Institutionalism)** (e.g., *"Being seen as endlessly reliable defines my value"*), and **Bounded Rationality** (e.g., underestimating how long tasks take or overestimating personal energy reserves). |
-| **3. Calibrated Structural Coupling** | Apply **tight coupling** to non-negotiable anchor routines (protected family dinners, sleep/exercise blocks, critical release deliverables, core financial/health checkups) and **loose coupling** to flexible, exploratory areas (weekend leisure, side projects, optional meetings, spontaneous travel or creative hobbies) that can expand or contract without breaking the whole system. |
-| **4. Intuitive-Analytical Synthesis** | Combine **analytical verification** (auditing actual calendar hours, energy patterns, and recovery needs) with **reflective intuition** (noticing early signs of irritability, disconnection, or exhaustion). Make a self-authored trade-off decision—such as deferring a non-essential side project for one quarter and delegating a task at work—and communicate boundaries transparently to stakeholders. |
+| **1. Environmental & Systemic Scan** | Map non-negotiable external pressures: fixed product release date, academic grading deadlines, finite energy/sleep hours, immovable family milestones, and workplace norms rewarding constant availability. *(Studio Baseline: Uncertainty `65%`, Rigidity `55%`, Complexity `80%`.)* |
+| **2. Idiosyncratic Filter & Bias Audit** | Surface assumptions driving overcommitment: keeping control (*"If I delegate or say no, things will not meet my standards"*), identity tied to endless reliability, and assuming every domain can stay at 5/5. *(Flagged Biases: Overconfidence, Status-Quo, Sunk-Cost.)* |
+| **3. Calibrated Structural Coupling** | *(Posture: `45%` Balanced/Hybrid.)* Apply **tight coupling** to non-negotiable anchor routines (family dinners, 7+ hours of sleep, core release deliverables, essential health checkups) and **loose coupling** to secondary side projects, optional meetings, and exploratory hobbies that can pause for one quarter. |
+| **4. Intuitive-Analytical Synthesis** | *(Balance: `55%` Empirical / `45%` Intuitive.)* Audit actual calendar hours, sleep consistency, task backlog, and OBS scores (target `3.80–4.50`), while watching for fatigue signals (irritability, disconnection). Intentionally shift Work (`5 → 4`) and Side Projects (`4 → 3`) to lift Family (`2 → 4`) and Health (`2 → 4`), raising OBS from `3.10` to `3.90`. |
 
-### 💡 Key Takeaway from the Case Study
-Work-life balance is not a static 50/50 equation; it is an ongoing **Strategic Choice** exercised under bounded rationality. By treating core health, key relationships, and mission-critical obligations as **tightly coupled anchors** while keeping secondary commitments **loosely coupled**, individuals protect long-term sustainability, preserve agency, and adapt gracefully when life's unexpected variables shift.
-
-## 🎯 6. General Case Study: Everything Comes Down to Making a Choice
+## 🎯 6. Case Study 2: Everything Comes Down to Making a Choice
 
 ### 📌 Scenario Overview
-In everyday life, people rarely face a single clean "right vs. wrong" textbook problem. Instead, progress is shaped by thousands of micro- and macro-decisions—such as choosing whether to **learn a new skill or stick with what is comfortable**, **speak up or stay silent**, **spend or save**, **react emotionally or pause to reflect**, or **commit to a path now versus waiting for more information**.
-
-Even avoiding a decision is itself a decision: choosing *not* to choose simply hands control over to inertia, habit, or external circumstances.
+After receiving blunt, critical feedback on a major project proposal, a decision-maker must choose whether to send an immediate defensive reply (habit), avoid the conversation entirely (inaction), or pause 24 hours to convert the critique into a constructive revision.
 
 ### 🔄 Applying the 4-Phase SCLM Cycle
 
 | Phase | Application to Everyday Strategic Choice |
 | :--- | :--- |
-| **1. Environmental & Systemic Scan** | Acknowledge the real constraints of the moment—time, energy, available options, and external consequences—without pretending alternatives are limitless. Identify what is within your control versus what is outside it. |
-| **2. Idiosyncratic Filter & Bias Audit** | Question your automatic reaction: *"Am I choosing this option out of genuine long-term value, or out of fear of discomfort, ego, social pressure, or habit?"* |
-| **3. Calibrated Structural Coupling** | Decide how strictly to commit: use **tight coupling** for high-stakes, irreversible choices (safety, ethics, foundational commitments, legal/financial obligations) and **loose coupling** for reversible, low-risk choices (trying a new tool, exploring a hobby, adjusting a daily routine) where experimentation is safe. |
-| **4. Intuitive-Analytical Synthesis** | Weigh the facts you *can* measure (costs, time, probabilities, past evidence) alongside your inner compass (values, instincts, integrity). Commit to the choice, own the outcome without blame, and treat the result as feedback for the next decision cycle. |
+| **1. Environmental & Systemic Scan** | Response window of 24–48 hours, fixed launch timeline, shared team expectations, and fast-paced messaging culture rewarding instant replies. *(Studio Baseline: Uncertainty `50%`, Rigidity `40%`, Complexity `60%`.)* |
+| **2. Idiosyncratic Filter & Bias Audit** | Desire to protect authority, wanting immediate validation for prior effort, and treating critique of a draft as a personal attack. *(Flagged Biases: Confirmation, Sunk-Cost, Availability.)* |
+| **3. Calibrated Structural Coupling** | *(Posture: `60%` Balanced/Hybrid.)* Apply **tight coupling** via a strict 24-hour cooling-off rule before sending high-stakes written replies, and **loose coupling** by brainstorming 2–3 alternative revisions openly with a trusted peer. |
+| **4. Intuitive-Analytical Synthesis** | *(Balance: `45%` Empirical / `55%` Intuitive.)* Separate factual gaps (budget, scope, timeline) from emotional tone, and ask: *"In six months, will I be proud of how I responded?"* Pause 24 hours, thank the reviewer, and share a revised trade-off matrix. |
 
-### 💡 Key Takeaway from the Case Study
-Whether in a classroom, a boardroom, a household, or a quiet personal moment, **within real-world constraints, everything comes down to making a choice**. The goal of the Strategic Choice Learning Model is not to eliminate uncertainty or guarantee perfect outcomes—it is to ensure that your choices are **conscious, examined, and self-authored**, rather than accidental.
+## 🎓 7. Case Study 3: Graduate Student Quarterly Reset (Floor Rule)
 
-## 📊 7. Weighting & Measurement Framework: Finding Optimal Balance
+### 📌 Scenario Overview
+A graduate student preparing for qualifying exams while working a research assistantship finds late-night lab hours pushing sleep and health to critical levels (`Score = 1`), triggering the **Hard-Constraint Floor Rule**.
 
-Because every learner operates under different constraints, goals, and energy reserves, an **optimal outcome** is rarely a universal 50/50 split. Instead, it is achieved by assigning **dynamic weights** to competing priorities, measuring **current alignment**, and calculating a **Weighted Strategic Fit Score** to guide where to tighten or loosen structural coupling.
+### 🔄 Applying the 4-Phase SCLM Cycle
+
+| Phase | Application to Qualifying Exam Reset |
+| :--- | :--- |
+| **1. Environmental & Systemic Scan** | Hard qualifying exam date, weekly lab deliverable quotas, minimum sleep needs for memory consolidation, and an academic culture that glorifies overwork. *(Studio Baseline: Uncertainty `55%`, Rigidity `75%`, Complexity `65%`.)* |
+| **2. Idiosyncratic Filter & Bias Audit** | Hesitancy to negotiate reduced lab hours with an advisor, wanting to appear tireless, and believing more hours awake equals better exam retention. *(Flagged Biases: Overconfidence, Anchoring, Status-Quo.)* |
+| **3. Calibrated Structural Coupling** | *(Posture: `30%` Tightly Coupled.)* Lock in a firm 11:00 PM lab cutoff and 7.5 hours of sleep alongside daily practice exams (**tight coupling**); keep optional reading groups and secondary analyses loosely scheduled until after the exam (**loose coupling**). |
+| **4. Intuitive-Analytical Synthesis** | *(Balance: `60%` Empirical / `40%` Intuitive.)* Track mock exam scores, daily energy ratings, and actual hours slept, while recognizing diminishing returns from fatigued re-reading. Request a 3-week schedule adjustment to pull Health/Sleep from `1` to `4` before exam day. |
+
+## 📊 8. Weighting & Measurement Framework: Optimal Balance Score (OBS)
+
+Because every learner operates under different constraints, goals, and energy reserves, an **optimal outcome** is rarely a universal 50/50 split. Instead, it is achieved by assigning **dynamic weights** to competing priorities, measuring **current alignment**, and calculating a **Weighted Strategic Fit Score**.
 
 ### 🧮 A. The Weighted Strategic Balance Formula
 
-Each priority or domain receives a **Priority Weight** ($W_i$) reflecting its current importance to the learner (all weights sum to $1.00$, or $100\%$) and an **Alignment Score** ($S_i$) from $1$ to $5$ reflecting how well current actions support it:
-
 $$\text{Optimal Balance Score (OBS)} = \sum_{i=1}^{n} (W_i \times S_i)$$
 
-*Adapted from additive weighted scoring and Multi-Attribute Utility Theory (MAUT; Keeney & Raiffa, 1993), with the hard-constraint floor rule accounting for real-world spillover and diminishing returns.*
-
-* **Target Range:** Typically **3.80 – 4.50** (a sustainable optimum that generally avoids both under-investment and burnout).
-* **Imbalance Signal:** Any domain with a high weight ($W_i \ge 0.25$) and a low alignment score ($S_i \le 2$) indicates an urgent **Strategic Choice Gap** requiring immediate recalibration.
+* **Target Range:** Typically **3.80 – 4.50** (a sustainable optimum avoiding both under-investment and burnout).
+* **Imbalance Signal:** Any domain with a high weight ($W_i \ge 0.25$) and a low alignment score ($S_i \le 2$) indicates an urgent **Strategic Choice Gap**.
 * **Hard-Constraint Floor Rule:** No high-weight domain ($W_i \ge 0.20$) should remain at a `1` regardless of the overall OBS score.
 
-### 📏 B. Measurement Scale (1–5 Alignment Rubric)
+### 📏 B. Measurement Scale (1–5 Alignment Rubric & Status Bands)
 
-| Score | Alignment Level | Observable Indicator |
-| :---: | :--- | :--- |
-| **5** | **Thriving / Anchored** | Consistently protected, energized, and producing strong outcomes with minimal friction. |
-| **4** | **Sustainable / On Track** | Meeting core expectations reliably with room to adapt when surprises occur. |
-| **3** | **Treading Water** | Adequate short-term performance, but driven by reactive effort rather than deliberate choice. |
-| **2** | **Strained / Drifting** | Frequent trade-off compromises, mounting backlog, or noticeable drop in quality/well-being. |
-| **1** | **Critical Gap** | Neglected, unsustainable, or actively eroding other high-priority domains. |
+| Score | Status Band | Alignment Level | Observable Indicator |
+| :---: | :---: | :--- | :--- |
+| **5** | **Aligned** | **Thriving / Anchored** | Consistently protected, energized, and producing strong outcomes with minimal friction. |
+| **4** | **Aligned** | **Sustainable / On Track** | Meeting core expectations reliably with room to adapt when surprises occur. |
+| **3** | **Watch** | **Treading Water** | Adequate short-term performance, driven by reactive effort rather than deliberate choice. |
+| **2** | **Strained** | **Strained / Drifting** | Frequent trade-off compromises, mounting backlog, or drop in quality/well-being. |
+| **1** | **Critical** | **Critical Gap** | Neglected, unsustainable, or actively eroding other high-priority domains. |
 
 ### ⚖️ C. Worked Example: Work, Family, Life & Community Balance
 
-Below is a sample quarterly calibration showing how a learner compares their **Current State** against a **Recalibrated Optimal Choice** *(tip: copy this table and replace the domains with your own—such as Coursework, Research, Career, and Wellness—to run a personal self-check)*:
-
-| Domain / Priority | Weight ($W_i$) | Current Score ($S_i$) | Current Weighted ($W_i \times S_i$) | Adjusted Coupling Choice | Target Score ($S_i'$) | Target Weighted ($W_i \times S_i'$) |
+| Domain / Priority | Weight ($W_i$) | Current Score ($S_i$) | Current Weighted | Adjusted Coupling Choice | Target Score ($S_i'$) | Target Weighted |
 | :--- | :---: | :---: | :---: | :--- | :---: | :---: |
 | **Work & Career Leadership** | `0.30` | `5` | `1.50` | Delegate non-core tasks; cap after-hours creep (**Tighten boundaries**) | `4` | `1.20` |
 | **Family & Key Relationships** | `0.30` | `2` | `0.60` | Protect anchor dinners & key milestones (**Tightly coupled**) | `4` | `1.20` |
@@ -144,33 +165,22 @@ Below is a sample quarterly calibration showing how a learner compares their **C
 | **Community & Leisure** | `0.05` | `2` | `0.10` | Maintain one high-value commitment (**Loosely coupled**) | `4` | `0.20` |
 | **Total** | **`1.00`** | — | **`3.10`** *(Imbalanced)* | — | — | **`3.90`** *(Optimal)* |
 
-*Note:* Notice that finding the optimal outcome here actually meant **lowering** Work from a `5` to a `4` and Learning/Side Projects from a `4` to a `3`. That intentional trade-off frees enough capacity to raise the overall weighted score from **3.10** to **3.90**.
-
-### 🔁 D. Operational Calibration Rules (Re-Weighting Over Time)
-
-1. **Weights Are Seasonal, Not Static:** Re-assign weights at natural inflection points (e.g., new quarter, semester start, major family event, or health recovery) rather than locking them permanently.
-2. **Apply the Calibrated Coupling Bands:**
-   * **$\ge 25\%$ Weight:** Typically warrants **tightly coupled** anchor routines.
-   * **$16\%–24\%$ Weight:** Best managed as **moderately / flexibly coupled** priorities with room to scale up or down.
-   * **$\le 15\%$ Weight:** Generally performs best as **loosely coupled**, flexible commitments.
-3. **Audit Both Numbers & Intuition (Phase 4 Check):** Treat the Weighted Score as an **analytical baseline**, then cross-check it against your lived intuition (*"Does a 3.90 actually feel sustainable, or am I hiding stress inside a high score?"*).
-
-## 💡 8. Practical Use Cases Across the SCLM
-
-* **Dual Forces:** A software engineering team deciding whether to adopt a new AI coding assistant weighs company security policies (*Open Systems*), team norms (*Cultural Theory*), industry shifts (*Population Ecology*), and legacy integration bugs (*Complexity*), while a senior developer checks personal preferences for technical control (*Critical Theory*), established standards (*Institutionalism*), and past tool frustrations (*Bounded Rationality*).
-* **4-Phase Learning Cycle:** A homeowner remodeling an older HVAC system scans climate, utility rates, ductwork, and permits (*Phase 1*); a capstone student audits whether a chosen framework actually fits the problem (*Phase 2*); a programming instructor pairs tightly coupled syntax drills with loosely coupled open-ended projects (*Phase 3*); and a physician combines lab imaging with clinical pattern recognition (*Phase 4*).
-* **Operational Principles:** A professional realizes staying in a stagnant role is an active choice (*Choice & Agency*); an emergency coordinator deploys radio teams using verified field data rather than waiting for 100% certainty (*Bounded Rationality*); an engineer uses a strict checklist for high-voltage wiring (*Tightly Coupled*) versus prototyping a new web layout (*Loosely Coupled*).
-* **Learner Cycle Workflow:** A professional planning a phased career transition maps financial runways and family milestones (*Phase 1*), checks ego tied to a job title (*Phase 2*), keeps retirement/healthcare tightly scheduled while exploring consulting loosely (*Phase 3*), and pilots the new schedule before committing (*Phase 4*).
-* **Work-Family-Life Balance:** During finals week, a professor juggling a corporate release and a family celebration locks in family dinners and 7 hours of sleep, delegates routine sprint tasks at work, and pauses optional side-project features until next month.
-* **Everyday Strategic Choice:** After receiving harsh project feedback, pausing 24 hours instead of firing off a defensive email turns an automatic reaction into a calm, constructive choice.
-* **Weighting & Measurement (OBS):** A graduate student assigns `0.40` to Exam Prep, `0.25` to Health/Sleep, `0.20` to Research, and `0.15` to Social/Family. When Health/Sleep drops to `1` (triggering the **floor rule**), late-night lab hours are capped to restore sleep before the exam.
-
 ## 📚 References & Theoretical Lineage
 
 1. Pham, J. D. (2006). *Strategic Choice Theory*.
 2. Marion, R. (2005). *Leadership in Education: Organizational Theory for the Practitioner* (2nd ed.). Merrill Prentice Hall.
 3. Bolman, L. G., & Deal, T. E. (2003). *Reframing Organizations: Artistry, Choice, and Leadership* (3rd ed.). Jossey-Bass.
-4. Keeney, R. L., & Raiffa, H. (1993). *Decisions with Multiple Objectives: Preferences and Value Trade-Offs* (2nd ed.). Cambridge University Press. *(Foundational work on Multi-Attribute Utility Theory (MAUT) and additive weighting models referenced in Section 7.)*
-5. Simon, H. A. (1997). *Administrative Behavior* (4th ed.). Free Press. *(Origin of bounded rationality and satisficing under real-world constraints.)*
-6. Weick, K. E. (1976). Educational organizations as loosely coupled systems. *Administrative Science Quarterly*, 21(1), 1–19. *(Theoretical basis for calibrated structural coupling.)*
-7. Saaty, T. L. (1980). *The Analytic Hierarchy Process*. McGraw-Hill. *(Framework for structured multi-criteria weighting and prioritization.)*
+4. Keeney, R. L., & Raiffa, H. (1993). *Decisions with Multiple Objectives: Preferences and Value Trade-Offs* (2nd ed.). Cambridge University Press.
+5. Simon, H. A. (1997). *Administrative Behavior* (4th ed.). Free Press.
+6. Weick, K. E. (1976). Educational organizations as loosely coupled systems. *Administrative Science Quarterly*, 21(1), 1–19.
+7. Saaty, T. L. (1980). *The Analytic Hierarchy Process*. McGraw-Hill.
+8. Rest, J. R. (1986). *Moral Development: Advances in Research and Theory*. Praeger. *(Ethical decision-making anchor referenced in Internal Forces.)*
+```[cite: 1, 2]
+
+---
+
+### Summary of Synced Updates from `sclm-studio.js`
+* **Internal Forces Expanded:** Added **Personal Thresholds & Priorities** (MAUT), **Moral Values & Ethical Compass** (Rest, 1986; Aristotle, including the internal movement reflective example), and **Learning Model & Cognitive Scaffolding** (Constructivism & TOTS Learning Model)[cite: 2].
+* **Phase 2 & Studio Formulas:** Added the **6-item Bias Audit Checklist**, **External Complexity Index** formula, and **Recommended Coupling Posture** formula with threshold bands (`< 35%`, `35–65%`, `> 65%`)[cite: 2].
+* **Case Study 3 Added:** Added the **Graduate Student Quarterly Reset (Floor Rule)** case study alongside the quantitative studio baselines for Case Studies 1 and 2[cite: 2].
+* **OBS Status Bands:** Added the exact studio UI labels (`Aligned`, `Watch`, `Strained`, `Critical`) to the 1–5 alignment rubric[cite: 2].
